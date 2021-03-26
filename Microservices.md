@@ -1,12 +1,10 @@
-# Microservices
-
 ## Architecture:
 
 434 directories, 1262 files
 
 ../microservices/  
 ├── api-gateway  
-│   ├── pom.xml  
+│   ├── **pom.xml**  
 │   ├── src  
 │   │   └── main  
 │   │       └── docker  
