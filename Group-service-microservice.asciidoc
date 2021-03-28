@@ -1,15 +1,13 @@
 ## Architecture
 
 
-test
-
 .
-├── README.md
-├── pom.xml
-├── src
-│   ├── main
-│   │   ├── java
-│   │   │   ├── api
+├── README.md    
+├── pom.xml    
+├── src    
+│   ├── main    
+│   │   ├── java    
+│   │   │   ├── api    
 │   │   │   │   ├── HelloWorldEndpoint.java
 │   │   │   │   └── RestApplication.java
 │   │   │   └── domain
