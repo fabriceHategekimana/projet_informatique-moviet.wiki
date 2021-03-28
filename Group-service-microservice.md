@@ -12,12 +12,12 @@
 │   │   │   │   └── RestApplication.java  
 │   │   │   └── domain  
 │   │   │       ├── model  
-│   │   │       └── service
-│   │   └── resources
-│   └── test
-│       ├── java
-│       │   ├── api
-│       │   └── domain
+│   │   │       └── service  
+│   │   └── resources  
+│   └── test  
+│       ├── java  
+│       │   ├── api  
+│       │   └── domain  
 │       │       ├── model
 │       │       └── service
 │       └── resources
