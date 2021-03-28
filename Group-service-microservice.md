@@ -1,12 +1,10 @@
 # Architecture
 
-├── README.md
-
-├── pom.xml
-
-└── src
-
-    ├── main
+.
++-- README.md
++-- pom.xml
++-- src
+|   +-- main
 
     │   ├── java
 
