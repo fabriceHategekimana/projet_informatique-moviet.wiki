@@ -1,6 +1,7 @@
 # Maven
 
 ## Ressources
+* [Maven in 5 minutes](https://maven.apache.org/guides/getting-started/maven-in-five-minutes.html)
 * [JUnit5, Maven in IntelliJ IDEA](https://www.youtube.com/c/SpringframeworkGuru/videos)
 * [Unit testing and integration testing using Maven and JUnit, not JUnit 5](https://youtu.be/mrhhOqx4uzA)
 
