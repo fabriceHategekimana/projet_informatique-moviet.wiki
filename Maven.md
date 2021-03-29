@@ -9,6 +9,9 @@ Java files with `Test` at the end will be used for unit testing in the `test` ph
 * [Maven surefire plugin JUnit 5 dependency](http://maven.apache.org/surefire/maven-surefire-plugin/examples/junit-platform.html)
 * [User guide](https://junit.org/junit5/docs/current/user-guide/)
 
+Examples:
+* [Unit test from microservices example](https://github.com/crystalzenchi/microservices/blob/master/counterparty-service/src/test/java/domain/service/CounterpartyServiceImplTest.java)
 
-## Old ressources
+## Ressources
+* [JUnit5, Maven in IntelliJ IDEA](https://www.youtube.com/c/SpringframeworkGuru/videos)
 * [Unit testing and integration testing using Maven and JUnit, not JUnit 5](https://youtu.be/mrhhOqx4uzA)
