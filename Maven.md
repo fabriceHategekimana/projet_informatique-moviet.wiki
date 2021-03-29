@@ -1,0 +1,12 @@
+# Maven
+
+* Unit test: [Maven surefire plugin](http://maven.apache.org/surefire/maven-surefire-plugin/)
+* Integration test : [Maven failsafe plugin](http://maven.apache.org/surefire/maven-failsafe-plugin/)
+
+## JUnit 5
+* [Maven surefire plugin JUnit 5 dependency](http://maven.apache.org/surefire/maven-surefire-plugin/examples/junit-platform.html)
+* [User guide](https://junit.org/junit5/docs/current/user-guide/)
+
+
+## Old ressources
+* [Unit testing and integration testing using Maven and JUnit, not JUnit 5](https://youtu.be/mrhhOqx4uzA)
