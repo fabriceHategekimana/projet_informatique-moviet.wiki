@@ -1,7 +1,7 @@
 # Documentation
 
 ## Back end:
-- Java
+- Java : [Maven, Unit tests, Integration tests](https://github.com/fabriceHategekimana/projet_informatique-moviet/wiki/Maven#maven)
 - Intellij
 - [Microservices](Microservices)
 
