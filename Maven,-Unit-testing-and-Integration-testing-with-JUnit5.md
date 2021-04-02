@@ -50,7 +50,75 @@ From [Introduction to JUnit 5](https://youtu.be/JnR2VoTw-sY). Need to learn more
 
 Examples:
 * [Unit test from microservices example](https://github.com/crystalzenchi/microservices/blob/master/counterparty-service/src/test/java/domain/service/CounterpartyServiceImplTest.java)
+---
+# Component test example with JUnit 5 and Lombok
+```Java
+package domain.model;
 
+import lombok.Data;
+import lombok.AllArgsConstructor;
+// https://projectlombok.org/features/all
+
+// just a test for lombok and unit testing
+@Data
+@AllArgsConstructor // without this : empty constructor generated
+public class Group {
+    private Integer id;
+}
+```
+```Java
+package domain.model;
+
+// Unit/Component testing using JUnit 5
+// https://junit.org/junit5/docs/current/user-guide/#writing-tests
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import org.junit.jupiter.api.Test;
+
+// just a test for unit testing
+public class GroupTest {
+    private final Group group=new Group(1);
+
+    @Test // if forget to put this : test not launched
+    void testGetId(){
+        assertEquals(1, group.getId() );
+        //assertEquals(true, true);
+    }
+
+    @Test
+    void testSetId(){
+        group.setId(10);
+        assertEquals(10, group.getId() );
+        //assertEquals(true, true);
+    }
+
+    // fail the test to see -> Build failure
+    /*
+    @Test
+    void testFailSetId(){
+        group.setId(6);
+        assertEquals(11, group.getId() );
+        //assertEquals(true, true);
+    }
+    */
+}
+```
+If you want to see the methods of the compiled `Group` class you can use `javap <nameofclass.class>` (e.g `javap group-service/target/classes/domain/model/Group.class`):
+
+Output:
+```
+Compiled from "Group.java"
+public class domain.model.Group {
+  public java.lang.Integer getId();
+  public void setId(java.lang.Integer);
+  public boolean equals(java.lang.Object);
+  protected boolean canEqual(java.lang.Object);
+  public int hashCode();
+  public java.lang.String toString();
+  public domain.model.Group(java.lang.Integer);
+}
+```
+
+---
 ## Ressources
 * [Maven in 5 minutes](https://maven.apache.org/guides/getting-started/maven-in-five-minutes.html)
 * [JUnit5, Maven in IntelliJ IDEA](https://www.youtube.com/watch?v=JnR2VoTw-sY&list=PL-KSt1w_h7Kl5v1PvxO9_7XQVh8vRFChs), [youtube channel](https://www.youtube.com/c/SpringframeworkGuru/videos)
