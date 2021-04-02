@@ -1,15 +1,23 @@
+Ressources are at the end of the page
 # Maven
 
-## Ressources
-* [Maven in 5 minutes](https://maven.apache.org/guides/getting-started/maven-in-five-minutes.html)
-* [JUnit5, Maven in IntelliJ IDEA](https://www.youtube.com/c/SpringframeworkGuru/videos)
-* [Unit testing and integration testing using Maven and JUnit, not JUnit 5](https://youtu.be/mrhhOqx4uzA)
 
 # Unit test and Integration test
 * Unit test: [Maven surefire plugin](http://maven.apache.org/surefire/maven-surefire-plugin/)
 * Integration test : [Maven failsafe plugin](http://maven.apache.org/surefire/maven-failsafe-plugin/)
 
 Java files with `Test` at the end will be used for unit testing in the `test` phase of the lifecycle while files with `IT` at the end are for integration tests (`verify` phase, after `package`).
+
+## Component/Unit testing : Dummy, Stubs, Fake, Mocks, Spy
+
+Quick summary of what they are (based on Steve Hostettler blog posts, see [Dummy, Stubs, Fakes, Mocks, Spy](https://www.hostettler.net/2014/05/18/fakes-stubs-dummy-mocks-doubles-and-all-that.html)):
+* Dummy : Objects only used to replace inputs/outputs for compilation. Not used for tests and should not change the behavior of the tests
+* Stubs (Partial implementation) : Object covering a limited number of cases (borderline cases) replacing a real implementation used by the Component Under Test.
+* Fake (Partial implementation) : Object covering many cases (and has some logic) replacing a real implementation used by the Component Under Test.
+* Mock: *"is a partial implementation that enables asserting on the component interactions."* - Steve Hostettler
+* Spy: *"is either a recorder for later use or a proxy on a real implementation that is used to override some specific behaviors."* - Steve Hostettler
+
+In general, tests should not take too long to run and should be done regularly.
 
 ## JUnit 5
 * [Introduction to JUnit5, JUnit5 modules](https://youtu.be/JnR2VoTw-sY) : JUnit Platform, JUnit Jupiter (programming model for writing the tests, tests annotations come from it, JUnit Vintage (for running JUnit 3 and 4 tests)
@@ -42,3 +50,11 @@ From [Introduction to JUnit 5](https://youtu.be/JnR2VoTw-sY). Need to learn more
 
 Examples:
 * [Unit test from microservices example](https://github.com/crystalzenchi/microservices/blob/master/counterparty-service/src/test/java/domain/service/CounterpartyServiceImplTest.java)
+
+## Ressources
+* [Maven in 5 minutes](https://maven.apache.org/guides/getting-started/maven-in-five-minutes.html)
+* [JUnit5, Maven in IntelliJ IDEA](https://www.youtube.com/c/SpringframeworkGuru/videos)
+* [Unit testing and integration testing using Maven and JUnit, not JUnit 5](https://youtu.be/mrhhOqx4uzA)
+* Blog posts : [Verification and Validation](https://www.hostettler.net/test/verification/validation/definition/2012/05/18/verification-validation-and-all-that.html), [Testing Levels](https://www.hostettler.net/unit%20tests/acceptance%20tests/tests%20levels/integration%20tests/verification/validation/2014/04/18/testing-levels.html), [Dummy, Stubs, Fakes, Mocks, Spy](https://www.hostettler.net/2014/05/18/fakes-stubs-dummy-mocks-doubles-and-all-that.html)
+
+
