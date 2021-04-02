@@ -1,6 +1,7 @@
 Ressources are at the end of the page
 # Maven
 
+* [Maven Complete tutorial for beginners video](https://youtu.be/JhSBS2OpGdU)
 
 # Unit test and Integration test
 * Unit test: [Maven surefire plugin](http://maven.apache.org/surefire/maven-surefire-plugin/)
