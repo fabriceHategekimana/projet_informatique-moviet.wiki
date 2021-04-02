@@ -8,7 +8,7 @@ From [Maven Complete tutorial for beginners video](https://youtu.be/JhSBS2OpGdU)
 3. **Test** : runs the units tests inside the project
 4. **Package** : packages the compiled source code into an Artifact (`.war`, `.jar` etc.) (under the build tag of the super pom, we specify plugins where "each **plugin** is associated with a **goal** which is linked to a lifecycle phase")
 5. **Integration-Test** : executes the Integration Tests
-6. **Verify** : verifies the resutls of the Integration Tests
+6. **Verify** : verifies the results of the Integration Tests
 7. **Install** : installs the created package into our local repository (`~./m2`)
 8. **Deploy** : deploys created package to the Remote Repository.
 
@@ -29,11 +29,29 @@ __Maven Phases__:
 
 * **clean** : cleans up artifacts created by prior builds
 * **site** : generates site documentation for this project
+## Dependency mechanism
+* https://maven.apache.org/guides/introduction/introduction-to-dependency-mechanism.html
 
 ## Difference between dependencies in DependencyManagement or not
 
 ## Difference between plugins in PluginManagement or not
 All plugins are defined under the build tag `<build>` `</build>` in the pom.xml
+
+## Profiles
+"Profiles can be used to to create customized build configuration in our project" (from the tutorial). For instance, we can define a profile where we skip unit/component tests with `<maven.test.skip>true</maven.test.skip>`:
+
+```xml
+<profiles>
+    <profile>
+        <id> <!--profile_id!--> </id>
+        <properties>
+            <maven.test.skip>true</maven.test.skip>
+        </properties>
+    </profile>
+<profiles>
+```
+
+Then we can just do `sudo mvn clean install -P<profile_id>` where we replace `<profile_id>` by the id we gave to the profile, for instance `skip-tests` if the id is `skip-tests`. `-P` stands for the profile option.
 
 ---
 # Unit test and Integration test
@@ -161,6 +179,7 @@ public class domain.model.Group {
 ---
 ## Ressources
 * [Maven in 5 minutes](https://maven.apache.org/guides/getting-started/maven-in-five-minutes.html)
+* [Maven Complete tutorial for beginners video](https://youtu.be/JhSBS2OpGdU), [written version of the tutorial](https://programmingtechie.com/2020/12/05/complete-maven-tutorial/)
 * [JUnit5, Maven in IntelliJ IDEA](https://www.youtube.com/watch?v=JnR2VoTw-sY&list=PL-KSt1w_h7Kl5v1PvxO9_7XQVh8vRFChs), [youtube channel](https://www.youtube.com/c/SpringframeworkGuru/videos)
 * [Unit testing and integration testing using Maven and JUnit, not JUnit 5](https://youtu.be/mrhhOqx4uzA)
 * Blog posts : [Verification and Validation](https://www.hostettler.net/test/verification/validation/definition/2012/05/18/verification-validation-and-all-that.html), [Testing Levels](https://www.hostettler.net/unit%20tests/acceptance%20tests/tests%20levels/integration%20tests/verification/validation/2014/04/18/testing-levels.html), [Dummy, Stubs, Fakes, Mocks, Spy](https://www.hostettler.net/2014/05/18/fakes-stubs-dummy-mocks-doubles-and-all-that.html)
