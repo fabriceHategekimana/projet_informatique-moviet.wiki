@@ -12,7 +12,7 @@ From [Maven Complete tutorial for beginners video](https://youtu.be/JhSBS2OpGdU)
 4. **Package** : packages the compiled source code into an Artifact (`.war`, `.jar` etc.) (under the build tag of the super pom, we specify plugins where "each **plugin** is associated with a **goal** which is linked to a lifecycle phase")
 5. **Integration-Test** : executes the Integration Tests
 6. **Verify** : verifies the results of the Integration Tests
-7. **Install** : installs the created package into our local repository (`~./m2`)
+7. **Install** : installs the created package into our local repository (`~.m2/`)
 8. **Deploy** : deploys created package to the Remote Repository.
 
 From [Maven in 5 minutes](https://maven.apache.org/guides/getting-started/maven-in-five-minutes.html):
