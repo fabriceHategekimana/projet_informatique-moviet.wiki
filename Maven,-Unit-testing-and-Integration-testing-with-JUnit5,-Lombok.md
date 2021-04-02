@@ -1,13 +1,40 @@
 Ressources are at the end of the page
 # Maven
 
-* [Maven Complete tutorial for beginners video](https://youtu.be/JhSBS2OpGdU)
+From [Maven Complete tutorial for beginners video](https://youtu.be/JhSBS2OpGdU) but some additionnal comments, these are the Maven build lifecycle phases:
+1. Validate : verifies if pom.xml is valid or not
+2. Compile : compiles the source code (including test). We obtain the `.class` files
+3. Test : runs the units tests inside the project
+4. Package : packages the compiled source code into an Artifact (`.war`, `.jar` etc.) (in the build section of the super pom, we specify)
+5. Integration-Test : executes the Integration Tests
+6. Verify : verifies the resutls of the Integration Tests
+7. Install : installs the created package into our local repository (`~./m2`)
+8. Deploy : deploys created package to the Remote Repository.
+
+From [Maven in 5 minutes](https://maven.apache.org/guides/getting-started/maven-in-five-minutes.html):
+__Maven Phases__:
+
+> Although hardly a comprehensive list, these are the most common default lifecycle phases executed.
+
+* validate: validate the project is correct and all necessary information is available
+* compile: compile the source code of the project
+* test: test the compiled source code using a suitable unit testing framework. These tests should not require the code be packaged or deployed
+* package: take the compiled code and package it in its distributable format, such as a JAR.
+* integration-test: process and deploy the package if necessary into an environment where integration tests can be run
+* verify: run any checks to verify the package is valid and meets quality criteria
+* install: install the package into the local repository, for use as a dependency in other projects locally
+* deploy: done in an integration or release environment, copies the final package to the remote repository for sharing with other developers and projects.
+> There are two other Maven lifecycles of note beyond the default list above. They are
+
+* clean: cleans up artifacts created by prior builds
+* site: generates site documentation for this project
+
 
 # Unit test and Integration test
 * Unit test: [Maven surefire plugin](http://maven.apache.org/surefire/maven-surefire-plugin/)
 * Integration test : [Maven failsafe plugin](http://maven.apache.org/surefire/maven-failsafe-plugin/)
 
-Java files with `Test` at the end will be used for unit testing in the `test` phase of the lifecycle while files with `IT` at the end are for integration tests (`verify` phase, after `package`).
+**Important:** Java files with `Test` at the end will be used for unit testing in the `test` phase of the lifecycle while files with `IT` at the end are for integration tests (`verify` phase, after `package`).
 
 ## Component/Unit testing : Dummy, Stubs, Fake, Mocks, Spy
 
