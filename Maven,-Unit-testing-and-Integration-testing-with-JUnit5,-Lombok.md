@@ -21,6 +21,7 @@ In general, tests should not take too long to run and should be done regularly.
 
 ## JUnit 5
 * [Introduction to JUnit5, JUnit5 modules](https://youtu.be/JnR2VoTw-sY) : JUnit Platform, JUnit Jupiter (programming model for writing the tests, tests annotations come from it, JUnit Vintage (for running JUnit 3 and 4 tests)
+* [JUnit5 (youtube playlist)](https://www.youtube.com/watch?v=JnR2VoTw-sY&list=PL-KSt1w_h7Kl5v1PvxO9_7XQVh8vRFChs)
 
 * [Maven surefire plugin JUnit 5 dependency](http://maven.apache.org/surefire/maven-surefire-plugin/examples/junit-platform.html)
 * [User guide](https://junit.org/junit5/docs/current/user-guide/)
@@ -131,5 +132,6 @@ public class domain.model.Group {
 * Blog posts : [Verification and Validation](https://www.hostettler.net/test/verification/validation/definition/2012/05/18/verification-validation-and-all-that.html), [Testing Levels](https://www.hostettler.net/unit%20tests/acceptance%20tests/tests%20levels/integration%20tests/verification/validation/2014/04/18/testing-levels.html), [Dummy, Stubs, Fakes, Mocks, Spy](https://www.hostettler.net/2014/05/18/fakes-stubs-dummy-mocks-doubles-and-all-that.html)
 * [Lombok installation for Maven](https://projectlombok.org/setup/maven)
 * [Lombok annotations, @Data, @AllArgsConstructor etc.](https://projectlombok.org/features/all)
+* [Constructors with Lombok (in French)](http://www.jouvinio.net/wiki/index.php/Constructeurs_avec_Lombox)
 * [Mockito](https://www.baeldung.com/mockito-series)
 
