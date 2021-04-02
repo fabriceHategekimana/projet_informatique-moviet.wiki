@@ -1,6 +1,9 @@
 Ressources are at the end of the page
 # Maven
 
+## Remarks
+* Maven uses a "reactor" to handle dependencies between modules
+
 ## Maven phases
 From [Maven Complete tutorial for beginners video](https://youtu.be/JhSBS2OpGdU) but some additionnal comments, these are the Maven build lifecycle phases:
 1. **Validate** : verifies if pom.xml is valid or not
@@ -29,6 +32,7 @@ __Maven Phases__:
 
 * **clean** : cleans up artifacts created by prior builds
 * **site** : generates site documentation for this project
+
 ## Dependency mechanism
 * https://maven.apache.org/guides/introduction/introduction-to-dependency-mechanism.html
 
@@ -180,6 +184,7 @@ public class domain.model.Group {
 ## Ressources
 * [Maven in 5 minutes](https://maven.apache.org/guides/getting-started/maven-in-five-minutes.html)
 * [Maven Complete tutorial for beginners video](https://youtu.be/JhSBS2OpGdU), [written version of the tutorial](https://programmingtechie.com/2020/12/05/complete-maven-tutorial/)
+* [Maven exercises and introduction](https://github.com/PInfo-2020/Exercises/tree/master/maven)
 * [JUnit5, Maven in IntelliJ IDEA](https://www.youtube.com/watch?v=JnR2VoTw-sY&list=PL-KSt1w_h7Kl5v1PvxO9_7XQVh8vRFChs), [youtube channel](https://www.youtube.com/c/SpringframeworkGuru/videos)
 * [Unit testing and integration testing using Maven and JUnit, not JUnit 5](https://youtu.be/mrhhOqx4uzA)
 * Blog posts : [Verification and Validation](https://www.hostettler.net/test/verification/validation/definition/2012/05/18/verification-validation-and-all-that.html), [Testing Levels](https://www.hostettler.net/unit%20tests/acceptance%20tests/tests%20levels/integration%20tests/verification/validation/2014/04/18/testing-levels.html), [Dummy, Stubs, Fakes, Mocks, Spy](https://www.hostettler.net/2014/05/18/fakes-stubs-dummy-mocks-doubles-and-all-that.html)
