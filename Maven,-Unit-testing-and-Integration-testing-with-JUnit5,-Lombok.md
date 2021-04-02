@@ -180,6 +180,14 @@ public class domain.model.Group {
 }
 ```
 
+## Additionnal commands
+
+To only run the `<nameoftest>` unit/component test:
+```bash
+$ sudo mvn -Dtest=<nameoftest>
+```
+with `<nameoftest>` being for example `GroupTest`. Wildcards also work, for instance `*Test` runs all the unit tests.
+
 ---
 ## Ressources
 * [Maven in 5 minutes](https://maven.apache.org/guides/getting-started/maven-in-five-minutes.html)
