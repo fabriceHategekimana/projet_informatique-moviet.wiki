@@ -184,9 +184,14 @@ public class domain.model.Group {
 
 To only run the `<nameoftest>` unit/component test:
 ```bash
-$ sudo mvn -Dtest=<nameoftest>
+$ sudo mvn test -Dtest=<nameoftest>
 ```
 with `<nameoftest>` being for example `GroupTest`. Wildcards also work, for instance `*Test` runs all the unit tests.
+
+To ignore unit/component tests, we can use `-DskipTests` for example in `sudo mvn <lifecycle> -DskipTests` with for instance `<lifecycle>` being `package`.
+
+We can also choose to run a specific integration test similarly to previously with unit/component tests by using `-Dit.tests` instead of `-Dtest`.
+
 
 ---
 ## Ressources
