@@ -53,7 +53,7 @@ Examples:
 
 ## Ressources
 * [Maven in 5 minutes](https://maven.apache.org/guides/getting-started/maven-in-five-minutes.html)
-* [JUnit5, Maven in IntelliJ IDEA](https://www.youtube.com/c/SpringframeworkGuru/videos)
+* [JUnit5, Maven in IntelliJ IDEA](https://www.youtube.com/watch?v=JnR2VoTw-sY&list=PL-KSt1w_h7Kl5v1PvxO9_7XQVh8vRFChs), [youtube channel](https://www.youtube.com/c/SpringframeworkGuru/videos)
 * [Unit testing and integration testing using Maven and JUnit, not JUnit 5](https://youtu.be/mrhhOqx4uzA)
 * Blog posts : [Verification and Validation](https://www.hostettler.net/test/verification/validation/definition/2012/05/18/verification-validation-and-all-that.html), [Testing Levels](https://www.hostettler.net/unit%20tests/acceptance%20tests/tests%20levels/integration%20tests/verification/validation/2014/04/18/testing-levels.html), [Dummy, Stubs, Fakes, Mocks, Spy](https://www.hostettler.net/2014/05/18/fakes-stubs-dummy-mocks-doubles-and-all-that.html)
 * [Mockito](https://www.baeldung.com/mockito-series)
