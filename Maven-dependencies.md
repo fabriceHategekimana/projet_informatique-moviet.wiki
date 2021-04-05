@@ -1,5 +1,7 @@
 
 # Dependencies that we might use, from [Steve Hostettler microservices template](https://github.com/hostettler/microservices/blob/master/pom.xml)
+
+**Note:** CDI=Contexts and Dependency Injection
 ```xml
 
             <dependency>
