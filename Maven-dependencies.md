@@ -1,3 +1,17 @@
+Currently, Javax dependencies seems to come from
+```xml
+  <dependencies>
+    <dependency>
+      <groupId>javax</groupId>
+      <artifactId>javaee-api</artifactId>
+      <version>8.0</version>
+      <scope>provided</scope>
+    </dependency>
+    
+  </dependencies>
+```
+
+in the pom.xml of group-service for instance
 
 # Dependencies that we might use, from [Steve Hostettler microservices template](https://github.com/hostettler/microservices/blob/master/pom.xml)
 
