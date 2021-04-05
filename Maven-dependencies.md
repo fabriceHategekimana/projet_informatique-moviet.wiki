@@ -3,6 +3,12 @@
 
 **Note:** CDI=Contexts and Dependency Injection
 ```xml
+            <dependency>
+                <groupId>io.rest-assured</groupId>
+                <artifactId>rest-assured</artifactId>
+                <version>4.2.0</version>
+                <scope>test</scope>
+            </dependency>
 
             <dependency>
                 <groupId>com.github.dadrus.jpa-unit</groupId>
@@ -10,18 +16,6 @@
                 <version>0.5.0</version>
                 <type>pom</type>
                 <scope>import</scope>
-            </dependency>
-            <dependency>
-                <groupId>javax.enterprise</groupId>
-                <artifactId>cdi-api</artifactId>
-                <version>2.0.SP1</version>
-                <scope>provided</scope>
-            </dependency>
-            <dependency>
-                <groupId>org.jboss.spec.javax.ws.rs</groupId>
-                <artifactId>jboss-jaxrs-api_2.0_spec</artifactId>
-                <version>1.0.1.Final</version>
-                <scope>provided</scope>
             </dependency>
 
             <dependency>
@@ -33,13 +27,6 @@
                 <groupId>org.aerogear.kafka</groupId>
                 <artifactId>kafka-cdi-extension</artifactId>
                 <version>0.1.0</version>
-            </dependency>
-
-            <dependency>
-                <groupId>io.rest-assured</groupId>
-                <artifactId>rest-assured</artifactId>
-                <version>4.2.0</version>
-                <scope>test</scope>
             </dependency>
 ```
 ## [`io.rest-assured`, REST API testing in Java](https://rest-assured.io)
@@ -87,3 +74,19 @@ lotto_resource_returns_200_with_expected_id_and_winners() {
 ## [`org.aerogear.kafka`, message broker](https://kafka.apache.org), [Steve Hostettler blog post](https://www.hostettler.net/2019/03/04/microservice-architecture-part-3.html)
 > Apache Kafka is an open-source distributed event streaming platform used by thousands of companies for high-performance data pipelines, streaming analytics, data integration, and mission-critical applications.
 
+## Maybe add this later ? if used
+
+```xml
+            <dependency>
+                <groupId>javax.enterprise</groupId>
+                <artifactId>cdi-api</artifactId>
+                <version>2.0.SP1</version>
+                <scope>provided</scope>
+            </dependency>
+            <dependency>
+                <groupId>org.jboss.spec.javax.ws.rs</groupId>
+                <artifactId>jboss-jaxrs-api_2.0_spec</artifactId>
+                <version>1.0.1.Final</version>
+                <scope>provided</scope>
+            </dependency>
+```
