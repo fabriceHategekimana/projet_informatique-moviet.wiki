@@ -1,8 +1,14 @@
 # Documentation
 
 ## Back end:
-- Java : [Maven, Unit tests, Integration tests, Lombok](https://github.com/fabriceHategekimana/projet_informatique-moviet/wiki/Maven,-Unit-testing-and-Integration-testing-with-JUnit5,-Lombok)
+
+### REST APIs, HTTP requests
+- REST APIs : [REST APIs and HTTP requests](https://github.com/fabriceHategekimana/projet_informatique-moviet/wiki/REST-API,-HTTP-requests)
+### Maven
+- [Maven, Unit tests, Integration tests, Lombok](https://github.com/fabriceHategekimana/projet_informatique-moviet/wiki/Maven,-Unit-testing-and-Integration-testing-with-JUnit5,-Lombok)
 - Intellij
+
+### Microservices
 - [Microservices](Microservices)
 
 ## Front end:
