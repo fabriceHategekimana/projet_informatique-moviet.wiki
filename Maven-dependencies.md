@@ -104,3 +104,14 @@ lotto_resource_returns_200_with_expected_id_and_winners() {
                 <scope>provided</scope>
             </dependency>
 ```
+
+And `javax.xml.bind` would be used to convert `xml` objects into Java objects but for the moment, not the priority.
+
+```xml
+			<dependency>
+				<groupId>javax.xml.bind</groupId>
+				<artifactId>jaxb-api</artifactId>
+				<version>2.3.1</version>
+				<scope>test</scope>
+			</dependency>
+```
