@@ -75,23 +75,29 @@ We can check that it works by going to `localhost:10080/groups` to see all the g
 ## Architecture
 
 
-.  
+group-service/  
 ├── README.md  
+├── group-service.iml  
+├── lombok.config  
 ├── pom.xml  
-└── src  
-    ├── main  
-    │   ├── java  
-    │   │   ├── api  
-    │   │   │   ├── HelloWorldEndpoint.java  
-    │   │   │   └── RestApplication.java  
-    │   │   └── domain  
-    │   │       ├── model  
-    │   │       └── service  
-    │   └── resources  
-    └── test  
-        ├── java  
-        │   ├── api  
-        │   └── domain  
-        │       ├── model  
-        │       └── service  
-        └── resources  
+├── src  
+│   ├── main  
+│   │   ├── java  
+│   │   │   ├── api  
+│   │   │   │   ├── GroupRestService.java  
+│   │   │   │   └── RestApplication.java  
+│   │   │   └── domain  
+│   │   │       ├── model  
+│   │   │       │   └── Group.java  
+│   │   │       └── service  
+│   │   │           ├── GroupService.java  
+│   │   │           └── GroupServiceImpl.java  
+│   │   └── resources  
+│   └── test  
+│       ├── java  
+│       │   ├── api  
+│       │   └── domain  
+│       │       ├── model  
+│       │       │   └── GroupTest.java  
+│       │       └── service  
+│       └── resources  
