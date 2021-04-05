@@ -82,6 +82,8 @@ lotto_resource_returns_200_with_expected_id_and_winners() {
 }
 ```
 
+[Example from microservices template](https://github.com/crystalzenchi/microservices/blob/master/counterparty-service/src/test/java/api/CounterpartyRestServiceIT.java)
+
 ## [`com.github.dadrus.jpa-unit`](https://github.com/dadrus/jpa-unit)
 > Implements JUnit 4 runner and rule, as well as JUnit 5 extension to enable easy testing of javax.persistence entities with an arbitrary persistence provider. Both JPA 2.0, as well as JPA 2.1 is supported (See Issues for limitations).
 
