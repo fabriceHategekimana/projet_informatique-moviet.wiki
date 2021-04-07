@@ -12,7 +12,7 @@
 ### Microservices
 - [Microservices](Microservices)
 
-##API Gateway
+## API Gateway
 [usage](https://github.com/fabriceHategekimana/projet_informatique-moviet/blob/api-gateway/documentation/api_gateway_doc.txt)
 
 ## Front end:
