@@ -2,6 +2,7 @@
 ## Tutorials
 * [Written Tutorial on REST APIs](https://www.restapitutorial.com)
 * [RESTful services, tutorialspoint](https://www.tutorialspoint.com/restful/index.htm)
+* [IT tests with Rest-Assured](https://www.baeldung.com/rest-assured-tutorial)
 * [JAX-RS (old video playlist tutorial)](https://www.youtube.com/watch?v=xkKcdK1u95s&list=PLqq-6Pq4lTTZh5U8RbdXq0WaYvZBz2rbn)
 
 # HTTP
