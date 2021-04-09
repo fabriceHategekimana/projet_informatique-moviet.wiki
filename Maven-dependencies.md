@@ -42,6 +42,12 @@ in the pom.xml of group-service for instance
                 <artifactId>kafka-cdi-extension</artifactId>
                 <version>0.1.0</version>
             </dependency>
+            <dependency>
+                <groupId>org.hamcrest</groupId>
+                <artifactId>hamcrest-all</artifactId>
+                <version>1.3</version>
+                <scope>test</scope>
+            </dependency>
 ```
 ## [`io.rest-assured`, REST API testing in Java](https://rest-assured.io)
 > Testing and validating REST services in Java is harder than in dynamic languages such as Ruby and Groovy. REST Assured brings the simplicity of using these languages into the Java domain
@@ -89,6 +95,9 @@ lotto_resource_returns_200_with_expected_id_and_winners() {
 
 ## [`org.aerogear.kafka`, message broker](https://kafka.apache.org), [Steve Hostettler blog post](https://www.hostettler.net/2019/03/04/microservice-architecture-part-3.html)
 > Apache Kafka is an open-source distributed event streaming platform used by thousands of companies for high-performance data pipelines, streaming analytics, data integration, and mission-critical applications.
+
+## [`org.hamcrest`](http://hamcrest.org)
+> Matchers that can be combined to create flexible expressions of intent
 
 ## Maybe add this later ? if used
 
