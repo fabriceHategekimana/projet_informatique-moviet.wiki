@@ -16,9 +16,15 @@
 - [usage](https://github.com/fabriceHategekimana/projet_informatique-moviet/blob/api-gateway/documentation/api_gateway_doc.txt)
 
 ## Front end:
-- Angular
-- Bootstrap 
+### technologies
+- [Angular](https://angular.io/docs)
+    - [Angular tutorial](https://angular.io/tutorial)
+- [Bootstrap 5](https://getbootstrap.com/docs/5.0/getting-started/introduction/)
+    - [cheatsheet](https://getbootstrap.com/docs/5.0/examples/cheatsheet/)
 - Typescript
+
+### web-ui
+- [How to use it](https://github.com/fabriceHategekimana/projet_informatique-moviet/blob/develop/web-ui/README.md)
 
 ## Other
 - [Git](Git)
