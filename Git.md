@@ -38,3 +38,10 @@ Delete branch [name] (in the repository)
 $ git push origin --delete [name]
 ```
 
+> Reapply commits on top of another base tip
+```bash
+$ git-rebase [name]
+```
+
+For example : `git-rebase develop` will "pull" develop into the current branch
+More informations : [Stack overflow](https://stackoverflow.com/questions/9587686/easier-way-to-keep-a-git-feature-branch-up-to-date/53874805), [git docs](https://git-scm.com/docs/git-rebase)
