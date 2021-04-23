@@ -59,6 +59,11 @@ Build and run docker containers
 ```bash
 ? docker-compose up
 ```
+And if we want to use a particular docker-compose file in detach mode.
+```bash
+? docker-compose -f <docker-compose-yml-file> up -d
+```
+
 Stop and remove docker containers
 ```bash
 ? docker-compose down
