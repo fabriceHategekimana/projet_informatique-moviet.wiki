@@ -35,7 +35,21 @@ Remove a docker container
 ? docker rm <container_name>
 ```
 
+List docker networks:
+```bash
+? docker network ls
+```
 
+To take a look at networks
+```bash
+? docker inspect <network_name>
+```
+
+To "enter" the docker container
+```bash
+? docker exec -it <container_name> bash
+```
+More informations in [the documentation](https://docs.docker.com/engine/reference/commandline/exec/). To exit, just tap `exit`
 
 # Docker-compose
 Docker-compose file is here to specify how to build images and run docker containers. We can either use existing images, build new images, pull images from docker-hub.
