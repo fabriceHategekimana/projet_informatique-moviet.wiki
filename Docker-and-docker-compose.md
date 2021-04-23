@@ -2,6 +2,7 @@
 
 ## Useful commands
 
+### Some basic commands
 Docker images are built by Maven for our microservices.
 
 Run a docker container where we map some host port to docker container port `10080:8080`
@@ -39,6 +40,18 @@ Restart stopped docker container
 ? docker start <container_name>
 ```
 
+### Some other commands
+
+To "enter" the docker container (interactive mode)
+```bash
+? docker exec -it <container_name> bash
+```
+More informations in [the documentation](https://docs.docker.com/engine/reference/commandline/exec/). To exit, just tap `exit`
+
+List docker images
+```bash
+? docker image ls
+```
 List docker networks:
 ```bash
 ? docker network ls
@@ -56,12 +69,6 @@ To take a look at networks
 ```bash
 ? docker inspect <network_name>
 ```
-
-To "enter" the docker container (interactive mode)
-```bash
-? docker exec -it <container_name> bash
-```
-More informations in [the documentation](https://docs.docker.com/engine/reference/commandline/exec/). To exit, just tap `exit`
 
 # Docker-compose
 Docker-compose file is here to specify how to build images and run docker containers. We can either use existing images, build new images, pull images from docker-hub.
