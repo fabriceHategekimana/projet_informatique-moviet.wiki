@@ -64,6 +64,9 @@ Stop and remove docker containers
 ? docker-compose down
 ```
 
+## Networks
+Networks in docker-compose are used to separate services communications.
+* [Video in French](https://youtu.be/hxVxmh3MlD8)
 
 # Resources
 ## Youtube playlists/videos in English
