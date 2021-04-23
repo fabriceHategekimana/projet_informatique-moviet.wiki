@@ -64,6 +64,11 @@ And if we want to use a particular docker-compose file in detach mode.
 ? docker-compose -f <docker-compose-yml-file> up -d
 ```
 
+For example:
+```bash
+? docker-compose -f docker-compose-microservices.yml up -d
+```
+
 Stop and remove docker containers
 ```bash
 ? docker-compose down
