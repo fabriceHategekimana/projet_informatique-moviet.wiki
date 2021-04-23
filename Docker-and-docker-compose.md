@@ -19,14 +19,14 @@ For instance, we can see
 CONTAINER ID   IMAGE                 COMMAND                  CREATED          STATUS          PORTS                     NAMES
 eb3ccd6ed514   unige/group-service   "/bin/sh -c 'java -D…"   25 seconds ago   Up 23 seconds   0.0.0.0:10080->8080/tcp   group-service
 ```
-where we have a mapping of host port 10080 to TCP container port 8080 for the docker container named `group-service` that used the image `unige/group-service` built by Maven.
+where we have a mapping of host port 10080 to TCP container port 8080 for the docker container named `group-service` that used the image `unige/group-service` built by Maven. In summary, we can see all the exposed ports of the docker containers, the name of the images, name of the containers, etc. `COMMAND` is something related to entrypoint, first process.
 
 See all running docker containers and stopped docker containers
 ```bash
 ? docker ps -a
 ```
 
-Kill a docker container
+Kill a docker container (can also use stop instead of kill, [info about differences](https://superuser.com/questions/756999/whats-the-difference-between-docker-stop-and-docker-kill#:~:text=Basically%20yes%2C%20the%20difference%20is,period)
 ```bash
 ? docker kill <container_name>
 ```
@@ -34,10 +34,22 @@ Remove a docker container
 ```bash
 ? docker rm <container_name>
 ```
+Restart stopped docker container
+```bash
+? docker start <container_name>
+```
 
 List docker networks:
 ```bash
 ? docker network ls
+```
+List docker volumes:
+```bash
+? docker volume ls
+```
+Show logs of a container
+```bash
+? docker logs <container_name>
 ```
 
 To take a look at networks
@@ -45,7 +57,7 @@ To take a look at networks
 ? docker inspect <network_name>
 ```
 
-To "enter" the docker container
+To "enter" the docker container (interactive mode)
 ```bash
 ? docker exec -it <container_name> bash
 ```
