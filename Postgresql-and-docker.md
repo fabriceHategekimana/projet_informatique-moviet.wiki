@@ -24,7 +24,7 @@ Enter interactive mode with psql, you can use the commands in the Example sectio
 
 # Example
 
-```
+```bash
 zenchi@DESKTOP-D4I6SV6:~/projet_informatique-moviet(group-service-db)$ docker exec -it group-service-database psql -U group-service
 psql (13.2 (Debian 13.2-1.pgdg100+1))
 Type "help" for help.
