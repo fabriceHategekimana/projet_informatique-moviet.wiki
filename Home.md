@@ -31,5 +31,7 @@
 - [How to use it](https://github.com/fabriceHategekimana/projet_informatique-moviet/blob/develop/web-ui/README.md)
 
 ## Other
-- [Git](Git)
+### Git
+- [Branch](Branch)
+- [Merge](Merge)
 
