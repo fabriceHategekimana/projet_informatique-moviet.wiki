@@ -1,7 +1,7 @@
 # Some remarks
 * By building and running with docker-compose, the initialization for Postgresql is done only once (need source) meaning that if we change the `POSTGRES_USER` is the yml file, we wouldn't find it if we do not "reinit correctly". To fix this problem, we can prune volumes by using `docker volume prune`
 * Name of a table cannot be `group` because this is used by SQL, same applies for other "keywords"
-* Use `docker logs <db-container-name>` to see logs and more informations for debugging. You can also "enter" the docker container using `docker exec -it <container_name> bash` or `docker exec -it <container_name> psql -U <username>` for testing queries interactively etc.
+* Use `docker logs <db-container-name>` to see logs and more informations for debugging. You can also "enter" the docker container using `docker exec -it <container_name> bash` or `docker exec -it <container_name> psql -U <username>` for testing queries interactively etc. (`-it` stands for interactive ("	Keep STDIN open even if not attached") and tty ("Allocate a pseudo-TTY"))
  
 > psql is a terminal-based front-end to PostgreSQL. It enables you to type in queries interactively, issue them to PostgreSQL, and see the query results. Alternatively, input can be from a file. In addition, it provides a number of meta-commands and various shell-like features to facilitate writing scripts and automating a wide variety of tasks.
 
