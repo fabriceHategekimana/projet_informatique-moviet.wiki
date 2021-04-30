@@ -2,6 +2,11 @@
 
 ## Back end:
 
+### Tutorials/templates from University
+* [Exercises 2020](https://github.com/PInfo-2020/Exercises)
+* [Microservices template](https://github.com/hostettler/microservices)
+* [Blog of Steve Hostettler](https://www.hostettler.net)
+
 ### Best videos/playlists/channels/links in French or English:
 * Fireship
 * [Maven, complete tutorial](https://www.youtube.com/watch?v=JhSBS2OpGdU&feature=youtu.be)
