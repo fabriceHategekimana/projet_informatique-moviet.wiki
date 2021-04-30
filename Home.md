@@ -2,6 +2,15 @@
 
 ## Back end:
 
+### Best videos/playlists/channels/links in French or English:
+* Fireship
+* [Maven, complete tutorial](https://www.youtube.com/watch?v=JhSBS2OpGdU&feature=youtu.be)
+* xavki (docker, docker-compose etc.)
+* koor.fr (JPA etc.)
+* (Maven in 5 minutes)[https://maven.apache.org/guides/getting-started/maven-in-five-minutes.html]
+* (restapitutorial.com)[https://www.restapitutorial.com]
+
+
 ### REST APIs, HTTP requests
 - REST APIs : [REST APIs and HTTP requests](https://github.com/fabriceHategekimana/projet_informatique-moviet/wiki/REST-API,-HTTP-requests)
 ### Maven
