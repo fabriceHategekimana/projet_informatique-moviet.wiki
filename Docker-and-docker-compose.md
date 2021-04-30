@@ -42,7 +42,7 @@ Restart stopped docker container
 
 ### Some other commands
 
-To "enter" the docker container (interactive mode)
+To "enter" the docker container (interactive mode), (`-it` stands for interactive ("Keep STDIN open even if not attached") and tty ("Allocate a pseudo-TTY"))
 ```bash
 ? docker exec -it <container_name> bash
 ```
@@ -101,6 +101,18 @@ For example:
 ```bash
 ? docker-compose -f docker-compose-microservices.yml down
 ```
+
+To see the different layers of a docker image with how much they take in space we can use
+```bash
+? docker history <image_name>
+```
+
+See difference between what we modified in the container and the image
+```bash
+? docker diff <container_name>
+```
+
+
 
 ## Networks
 Networks in docker-compose are used to separate services communications.
