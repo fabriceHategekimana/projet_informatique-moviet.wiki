@@ -5,7 +5,7 @@
 ### Best videos/playlists/channels/links in French or English:
 * Fireship
 * [Maven, complete tutorial](https://www.youtube.com/watch?v=JhSBS2OpGdU&feature=youtu.be)
-* xavki (docker, docker-compose etc.)
+* xavki ([docker](https://www.youtube.com/watch?v=fdlZqRZXWOc&list=PLn6POgpklwWq0iz59-px2z-qjDdZKEvWd&index=2), [docker-compose](https://www.youtube.com/watch?v=pMAGe6nTkws&list=PLn6POgpklwWqaC1pdx02SrrgOaL2ZL7G0) etc.)
 * koor.fr (JPA etc.)
 * [Maven in 5 minutes](https://maven.apache.org/guides/getting-started/maven-in-five-minutes.html)
 * [restapitutorial.com](https://www.restapitutorial.com)
