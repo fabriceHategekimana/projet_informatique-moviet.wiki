@@ -1,7 +1,9 @@
-
+# Container vs Application Managed EntityManager
+Container managed entity manager are injected using the `@PersistenceContext`. The container will take care of creating a new entity manager for each thread and close it automatically etc. while in application managed EntityManager, we need to specify ourselves when to close the entity manager, create entity manager from the entity manager factory etc.
 
 # Resources
 ## Websites in French
 * [Koor.fr](https://koor.fr/Java/TutorialJEE/jee_jpa_introduction.wp)
 ## Websites in English
 * [Stack overflow, Persistence unit vs JTA](https://stackoverflow.com/questions/1962525/persistence-unit-as-resource-local-or-jta)
+* [Hibernate entity manager (and Container vs Application Managed EntityManager)](https://www.baeldung.com/hibernate-entitymanager)
