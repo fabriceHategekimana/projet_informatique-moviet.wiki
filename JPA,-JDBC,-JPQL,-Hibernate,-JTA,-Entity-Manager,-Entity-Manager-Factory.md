@@ -7,3 +7,5 @@ Container managed entity manager are injected using the `@PersistenceContext`. T
 ## Websites in English
 * [Stack overflow, Persistence unit vs JTA](https://stackoverflow.com/questions/1962525/persistence-unit-as-resource-local-or-jta)
 * [Hibernate entity manager (and Container vs Application Managed EntityManager)](https://www.baeldung.com/hibernate-entitymanager)
+* [Container vs application managed entity manager](https://www.byteslounge.com/tutorials/container-vs-application-managed-entitymanager)
+* [Persistence context type, transaction vs extended](https://www.byteslounge.com/tutorials/jpa-extended-persistence-context)
