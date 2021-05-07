@@ -119,6 +119,7 @@ Networks in docker-compose are used to separate services communications.
 * [Video in French](https://youtu.be/hxVxmh3MlD8)
 
 # Resources
+* [Stack overflow, difference between docker compose build and docker build](https://stackoverflow.com/questions/50230399/what-is-the-difference-between-docker-compose-build-and-docker-build)
 ## Youtube playlists/videos in English
 * [Docker, Docker-compose by Fireship](https://www.youtube.com/watch?v=Gjnup-PuquQ&list=PL0vfts4VzfNjTHIOupS8u9cxTYtz5RPYU)
 * [Docker-compose in 12 minutes](https://youtu.be/Qw9zlE3t8Ko)
