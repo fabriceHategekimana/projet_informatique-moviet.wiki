@@ -60,7 +60,7 @@ Then we can just do `sudo mvn clean install -P<profile_id>` where we replace `<p
 ---
 # Unit test and Integration test
 
-We use JUnit5 for unit tests and with Dadrus JPA-unit for testing databases. We can also use Mockito
+We use JUnit5 for unit tests and with Dadrus JPA-unit for testing databases. We also use Mockito.
 
 * Unit test: [Maven surefire plugin](http://maven.apache.org/surefire/maven-surefire-plugin/)
 * Integration test : [Maven failsafe plugin](http://maven.apache.org/surefire/maven-failsafe-plugin/)
