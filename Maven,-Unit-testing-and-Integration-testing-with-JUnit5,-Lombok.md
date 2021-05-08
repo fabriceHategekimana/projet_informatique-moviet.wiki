@@ -59,6 +59,9 @@ Then we can just do `sudo mvn clean install -P<profile_id>` where we replace `<p
 
 ---
 # Unit test and Integration test
+
+We use JUnit5 for unit tests and with Dadrus JPA-unit for testing databases. We can also use Mockito
+
 * Unit test: [Maven surefire plugin](http://maven.apache.org/surefire/maven-surefire-plugin/)
 * Integration test : [Maven failsafe plugin](http://maven.apache.org/surefire/maven-failsafe-plugin/)
 
@@ -191,6 +194,14 @@ with `<nameoftest>` being for example `GroupTest`. Wildcards also work, for inst
 To ignore unit/component tests, we can use `-DskipTests` for example in `sudo mvn <lifecycle> -DskipTests` with for instance `<lifecycle>` being `package`.
 
 We can also choose to run a specific integration test similarly to previously with unit/component tests by using `-Dit.tests` instead of `-Dtest`.
+
+# Integration tests
+
+We use restassured for integration tests (need containers running before the Maven verify phase).
+
+# JAva COde COverage
+
+You can go in `target/site/jacoco/index.html` to see coverage informations if not from sonarcloud
 
 
 ---
