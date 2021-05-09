@@ -45,6 +45,11 @@
 - [How to use it](https://github.com/fabriceHategekimana/projet_informatique-moviet/blob/develop/web-ui/README.md)
 
 ## Other
+
+### Server
+- [Kubernetes](Kubernetes)
+- [Helm](Helm)
+
 ### Git
 - [Branch](Branch)
 - [Merge](Merge)
