@@ -67,6 +67,9 @@ kubectl get deployments
 kubectl get pods
 ```
 
+```bash
+kubectl get secrets
+```
 
 # Créer dans le cluster
 On peut aussi créer différentes composants dans kubernetes. Il y a deux méthodes:
