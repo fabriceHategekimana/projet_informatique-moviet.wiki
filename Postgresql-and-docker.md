@@ -90,7 +90,7 @@ group-service=#
 And use `\q` to quit.
 
 # In Microk8s Kubectl
-You have to use `kubectl exec -it <pod_name_of_db>  -- psql -U <username>`.
+You have to use `kubectl exec -it <db-pod_name>  -- psql -U <username>`.
 
 # Resources
 ## Youtube videos/playlists in English
