@@ -89,6 +89,9 @@ group-service=#
 
 And use `\q` to quit.
 
+# In Microk8s Kubectl
+You have to use `kubectl exec -it <pod_name_of_db>  -- psql -U <username>`.
+
 # Resources
 ## Youtube videos/playlists in English
 * [PostgreSQL and Docker - getting started](https://youtu.be/A8dErdDMqb0)
