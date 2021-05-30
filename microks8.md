@@ -51,3 +51,14 @@ microk8s kubectl create services
 ```bash
 kubectl create service nodeport nginx --tcp=80:80
 ```
+
+`microk8s kubectl exec -it <db-pod_name>  -- psql -U <username>`
+```
+microk8s kubectl exec -it group-service-database  -- psql -U group-service
+```
+
+`microk8s kubectl exec -it <db-pod_name> bash
+```
+microk8s kubectl exec -it group-service-database bash
+```
+This command above might be used to check if the `.sql` files are copied in the docker entry point of a database.
