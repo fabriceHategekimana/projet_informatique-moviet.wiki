@@ -52,7 +52,7 @@ microk8s kubectl create services
 kubectl create service nodeport nginx --tcp=80:80
 ```
 
-## Useful commands paired with PostgreSQL database
+## Useful commands for PostgreSQL database containers
 `microk8s kubectl exec -it <db-pod_name>  -- psql -U <username>`
 ```
 microk8s kubectl exec -it group-service-database  -- psql -U group-service
